@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+python/*.egg-info/
+python/build/
+python/dist/
+
+# C
+c/*.o
+c/src/*.o
+c/*.a
+c/tests/test_si
+!c/tests/test_si.c
+
+# Divers
+*.swp
+.DS_Store

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "si"
+version = "1.0.0"
+description = "Système International d'unités : conversion d'unités, constantes physiques avec incertitude, arrondi métrologique."
+authors = [{ name = "G. Dougniaux" }]
+license = { text = "GPL-3.0-or-later" }
+readme = "../README.md"
+requires-python = ">=3.9"
+
+[tool.setuptools]
+packages = ["si"]
